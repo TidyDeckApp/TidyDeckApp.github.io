@@ -206,22 +206,22 @@
 <section id="telecharger" aria-labelledby="t-dl">
   <div class="enveloppe">
     <h2 id="t-dl">Télécharger</h2>
-    <p class="intro">Version 0.6.2 pour Windows 10 et 11, construite le 20 novembre 2026. Aucun droit administrateur au démarrage.</p>
+    <p class="intro">Version 0.6.3 pour Windows 10 et 11, construite le 13 décembre 2026. Aucun droit administrateur au démarrage.</p>
     <div class="telecharger">
       <h3>1. Récupère le fichier</h3>
-      <p><a class="bouton" href="https://github.com/TidyDeckApp/TidyDeckApp/releases/download/v0.6.2/TidyDeck-0.6.2-win64.zip">TidyDeck-0.6.2-win64.zip</a></p>
+      <p><a class="bouton" href="https://github.com/TidyDeckApp/TidyDeckApp/releases/download/v0.6.3/TidyDeck-0.6.3-win64.zip">TidyDeck-0.6.3-win64.zip</a></p>
       <p>Une fois l'empreinte vérifiée (étape 2), décompresse le dossier <code>TidyDeck</code> où tu veux (par exemple <code>C:\TidyDeck</code>) et double-clique sur <code>TidyDeck.exe</code>. Pour le retirer : supprime le dossier.</p>
 
       <h3>2. Vérifie que le fichier est intact</h3>
-      <p><code>TidyDeck-0.6.2-win64.zip</code> (12&nbsp;046&nbsp;659 octets). Empreinte SHA-256 attendue :</p>
-      <pre class="empreinte"><code>669cdf877344dc7724c133459bd054abab2df7939890a5c2da9c3b4ee4916cd0</code></pre>
+      <p><code>TidyDeck-0.6.3-win64.zip</code> (11&nbsp;756&nbsp;018 octets). Empreinte SHA-256 attendue :</p>
+      <pre class="empreinte"><code>03ba1e54131750c716ed7b9e0701695ad29dbb04e1fc8f38d3f1d047f6299020</code></pre>
       <p>Pour cette étape, laisse le zip dans ton dossier <strong>Téléchargements</strong> (son vrai nom reste <code>Downloads</code>, même en français). Ouvre le menu Démarrer, tape <code>cmd</code>, fais Entrée, puis colle cette ligne et fais Entrée :</p>
-      <pre><code>certutil -hashfile "%USERPROFILE%\Downloads\TidyDeck-0.6.2-win64.zip" SHA256</code></pre>
+      <pre><code>certutil -hashfile "%USERPROFILE%\Downloads\TidyDeck-0.6.3-win64.zip" SHA256</code></pre>
       <p>La ligne du milieu doit correspondre à l'empreinte ci-dessus. Si le résultat est différent, n’ouvre pas le fichier.</p>
-      <p>Archive du code source : <a href="https://github.com/TidyDeckApp/TidyDeckApp/releases/download/v0.6.2/TidyDeck-0.6.2.zip">TidyDeck-0.6.2.zip</a> (485&nbsp;744 octets), empreinte attendue <code>2feb56baa9bb84ae4316699ef03c3194c5df966f6d70c7eb94247e374195579e</code>.</p>
+      <p>Archive du code source : <a href="https://github.com/TidyDeckApp/TidyDeckApp/releases/download/v0.6.3/TidyDeck-0.6.3.zip">TidyDeck-0.6.3.zip</a> (521&nbsp;707 octets), empreinte attendue <code>0867344743ba4f183e1dfa15cbf6431ee725568cc87c3199873c096678f3d1d5</code>.</p>
 
       <h3>3. Regarde l'analyse antivirus</h3>
-      <p>VirusTotal, analyse du 20 novembre 2026 : <b>0 moteur sur 63</b> pour le win64 (<a href="https://www.virustotal.com/gui/file/669cdf877344dc7724c133459bd054abab2df7939890a5c2da9c3b4ee4916cd0/detection" rel="noopener">rapport</a>) et <b>0 moteur sur 64</b> pour l'archive source (<a href="https://www.virustotal.com/gui/file/2feb56baa9bb84ae4316699ef03c3194c5df966f6d70c7eb94247e374195579e/detection" rel="noopener">rapport</a>). Détails sur <a href="analyse-antivirus.html" target="_blank">l'analyse antivirus</a>.</p>
+      <p>VirusTotal, analyse du 13 décembre 2026 : <b>0 moteur sur 67</b> pour le win64 (<a href="https://www.virustotal.com/gui/file/03ba1e54131750c716ed7b9e0701695ad29dbb04e1fc8f38d3f1d047f6299020/detection" rel="noopener">rapport</a>) et <b>0 moteur sur 65</b> pour l'archive source (<a href="https://www.virustotal.com/gui/file/0867344743ba4f183e1dfa15cbf6431ee725568cc87c3199873c096678f3d1d5/detection" rel="noopener">rapport</a>). Détails sur <a href="analyse-antivirus.html" target="_blank">l'analyse antivirus</a>.</p>
       <p>Un score est une photo à un instant donné, pas une garantie. C'est pour cela que le code est ouvert.</p>
 
       <h3>Un avertissement de Windows ?</h3>
@@ -233,6 +233,12 @@
 <section aria-labelledby="t-nouveautes">
   <div class="enveloppe texte-etroit">
     <h2 id="t-nouveautes">Nouveautés</h2>
+    <h3 style="margin:0 0 8px;font-size:20px;color:var(--marine)">0.6.3 — publiée le 13 décembre 2026</h3>
+    <ul class="liste-nette">
+      <li><strong>Lancement automatique.</strong> Si tu déplaces TidyDeck ou installes une nouvelle version dans un autre dossier, l'entrée « démarrer avec Windows » est <strong>redirigée</strong> vers la version que tu ouvres, au lieu d'être supprimée. Si l'ancienne copie existe encore, TidyDeck te pose une seule question. Le changement est noté dans Journaux et annulable. Au démarrage réduit avec Windows, il ne demande rien.</li>
+      <li><strong>Mode Discret</strong> : si TidyDeck est fermé de force pendant ce mode, ton réglage de notifications Windows d'origine est remis au lancement suivant.</li>
+      <li><strong>Info PC</strong> : la mémoire (RAM) et les disques sont relus quand ils changent. Nouveau bouton « ↻ Actualiser » pour relire ton matériel à la demande.</li>
+    </ul>
     <h3 style="margin:0 0 8px;font-size:20px;color:var(--marine)">0.6.2 — publiée le 20 novembre 2026</h3>
     <ul class="liste-nette">
       <li><strong>Rappels, une notification par rappel.</strong> Chaque rappel (hydratation, repas, snacks, pause visuelle, étirements, créneaux personnalisés) règle son <strong>Son</strong>, son <strong>Visuel</strong>, les deux ou aucun. Un lien « Appliquer à tous les rappels » reprend un réglage pour toute la page.</li>

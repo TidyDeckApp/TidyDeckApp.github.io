@@ -1,5 +1,13 @@
 # Journal des versions — TidyDeck
 
+## 0.6.3 — publiée le 13 décembre 2026
+
+- **Lancement automatique.** Si tu déplaces TidyDeck ou installes une nouvelle version dans un autre dossier, l'entrée « démarrer avec Windows » est **redirigée** vers la version que tu ouvres, au lieu d'être supprimée. Si l'ancienne copie existe encore, TidyDeck te pose une seule question. Le changement est noté dans Journaux et annulable. Au démarrage réduit avec Windows, il ne demande rien.
+- **Mode Discret** : si TidyDeck est fermé de force pendant ce mode, ton réglage de notifications Windows d'origine est remis au lancement suivant.
+- **Info PC** : la mémoire (RAM) et les disques sont relus quand ils changent. Nouveau bouton « ↻ Actualiser » pour relire ton matériel à la demande.
+
+Téléchargements et empreintes SHA-256 : https://github.com/TidyDeckApp/TidyDeckApp/releases/tag/v0.6.3
+
 ## 0.6.2 — publiée le 20 novembre 2026
 
 - **Rappels, une notification par rappel.** Chaque rappel (hydratation, repas, snacks, pause visuelle, étirements, créneaux personnalisés) règle son **Son**, son **Visuel**, les deux ou aucun. Un lien « Appliquer à tous les rappels » reprend un réglage pour toute la page.
@@ -24,6 +32,14 @@ Téléchargements et empreintes SHA-256 : https://github.com/TidyDeckApp/TidyDec
 Téléchargements et empreintes SHA-256 : https://github.com/TidyDeckApp/TidyDeckApp/releases/tag/v0.6.1
 
 # Changelog — TidyDeck
+
+## 0.6.3 — released December 13, 2026
+
+- **Auto-launch.** If you move TidyDeck or install a new version in another folder, the "start with Windows" entry is **redirected** to the version you open instead of being removed. If the old copy still exists, TidyDeck asks a single question. The change is logged in Journals and can be undone. When started minimized with Windows, it asks nothing.
+- **Discreet mode:** if TidyDeck is force-closed during this mode, your original Windows notification setting is put back at the next launch.
+- **PC info:** memory (RAM) and drives are re-read when they change. New "↻ Refresh" button to re-read your hardware on demand.
+
+Downloads and SHA-256 fingerprints: https://github.com/TidyDeckApp/TidyDeckApp/releases/tag/v0.6.3
 
 ## 0.6.2 — released November 20, 2026
 
